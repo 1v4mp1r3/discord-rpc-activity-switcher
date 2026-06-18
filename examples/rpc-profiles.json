@@ -1,0 +1,27 @@
+{
+  "client_id": "YOUR_DISCORD_APPLICATION_CLIENT_ID",
+  "profiles": {
+    "coding": {
+      "details": "Building a side project",
+      "state": "Python CLI",
+      "activity_type": "playing",
+      "large_image": "terminal",
+      "large_text": "Terminal",
+      "small_image": "python",
+      "small_text": "Python",
+      "buttons": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/1v4mp1r3/discord-rpc-activity-switcher"
+        }
+      ]
+    },
+    "study": {
+      "details": "Reading docs",
+      "state": "Discord Rich Presence",
+      "activity_type": "watching",
+      "large_image": "docs",
+      "large_text": "Documentation"
+    }
+  }
+}

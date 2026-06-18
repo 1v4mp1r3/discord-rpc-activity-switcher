@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "discord-rpc-activity-switcher"
+version = "0.1.0"
+description = "A small CLI for switching Discord Rich Presence profiles through local RPC IPC"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "1v4mp1r3" }]
+keywords = [
+  "discord",
+  "discord-rpc",
+  "rich-presence",
+  "ipc",
+  "cli",
+  "activity",
+  "profile-switcher",
+  "developer-tools"
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Communications :: Chat",
+  "Topic :: Utilities"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/1v4mp1r3/discord-rpc-activity-switcher"
+Repository = "https://github.com/1v4mp1r3/discord-rpc-activity-switcher"
+Issues = "https://github.com/1v4mp1r3/discord-rpc-activity-switcher/issues"
+
+[project.scripts]
+discord-rpc-switcher = "discord_rpc_switcher.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
